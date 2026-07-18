@@ -19,26 +19,6 @@ Today, I'm building **SPKTKL**—a next-generation competitive gaming platform t
 
 My passion lies in solving difficult engineering problems at scale and designing systems that are resilient, observable, and built for long-term evolution.
 
----
-
-## Building SPKTKL
-
-SPKTKL is being architected as a cloud-native, event-driven platform where competitive gaming is continuously organized, broadcast, and monetized.
-
-Areas of focus include:
-
-- 🎮 Automated Matchmaking
-- 📡 Real-Time Communication
-- 🎥 Live Video Broadcasting
-- ⚡ Event-Driven Microservices
-- 🏆 Competitive Ranking Systems
-- 📊 Scoring & Analytics
-- 💳 Payments & Digital Wallets
-- ☁️ Cloud Infrastructure & DevOps
-
-The goal isn't simply to build another gaming platform—it's to build the underlying infrastructure for the next generation of competitive gaming.
-
----
 
 ## Technology
 
