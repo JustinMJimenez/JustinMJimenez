@@ -19,40 +19,6 @@ Today, I'm building **SPKTKL**—a next-generation competitive gaming platform t
 
 My passion lies in solving difficult engineering problems at scale and designing systems that are resilient, observable, and built for long-term evolution.
 
-
-## Technology
-
-### Languages
-
-- C#
-- JavaScript
-- TypeScript
-- Node.js
-- SQL
-
-### Cloud & Infrastructure
-
-- Amazon Web Services (AWS)
-- Terraform
-- Docker
-- GitHub Actions
-
-### Backend
-
-- Node.js
-- Hapi
-- REST APIs
-- WebSockets
-- Kafka
-
-### Data
-
-- MongoDB Atlas
-- PostgreSQL
-- Redis
-
----
-
 ## Engineering Interests
 
 I enjoy working on systems involving:
@@ -86,7 +52,6 @@ I enjoy working on systems involving:
 
 ## GitHub Stats
 
-> Replace `YOUR_USERNAME` with your GitHub username.
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JustinMJimenez&show_icons=true&hide_border=true)
 
