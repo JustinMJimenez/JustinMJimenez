@@ -1,69 +1,64 @@
 # Hi, I'm Justin 👋
 
-Software Architect • Founder • Building the future of competitive gaming.
+**Software Architect** · Distributed Systems · Platform Engineering · Cloud Infrastructure
 
 ---
 
-## About Me
+## About
 
-I'm a Software Architect with nearly two decades of experience designing and delivering distributed systems across industries including:
+I'm a Software Architect with 15+ years designing and delivering distributed systems across financial technology, regulated enterprise data, automotive, e-commerce, and professional services.
 
-- Financial Technology
-- Government
-- Automotive
-- E-Commerce
-- Artificial Intelligence
-- Cloud Infrastructure
+Most of my work sits at the intersection of **scale, compliance, and long-term maintainability** — systems that move money, carry regulatory obligations (FedRAMP, SOC 2, PCI), and have to keep working as teams and requirements shift around them.
 
-Today, I'm building **SPKTKL**—a next-generation competitive gaming platform that combines automated competition, live broadcasting, creator monetization, and real-time infrastructure into a single ecosystem.
-
-My passion lies in solving difficult engineering problems at scale and designing systems that are resilient, observable, and built for long-term evolution.
-
-## Engineering Interests
-
-I enjoy working on systems involving:
-
-- Distributed Systems
-- Microservice Architecture
-- Event-Driven Design
-- Real-Time Infrastructure
-- Video Streaming
-- Cloud Native Applications
-- Platform Engineering
-- Software Architecture
-- Developer Experience
+These days I build platforms end to end: architecture, infrastructure, backend services, and the client applications on top of them.
 
 ---
 
-## Philosophy
+## What I'm Building With
 
-> Great software isn't defined by clever code—it's defined by systems that remain understandable, reliable, and adaptable as they grow.
+**Cloud & Infrastructure**
+AWS (ECS Fargate · Lambda · API Gateway · CloudFront · WAF · Cognito · Route 53 · SQS · EventBridge · S3 · KMS · Secrets Manager) · Terraform · Infrastructure as Code · Docker · Kubernetes · GCP · Azure
+
+**Architecture & Messaging**
+Microservices · Event-Driven Architecture · Apache Kafka · Amazon MSK · RESTful APIs · WebSockets · API gateways and edge routing · service-to-service trust and signing
+
+**Data**
+Aurora PostgreSQL · MongoDB · Redis · DynamoDB · double-entry transactional ledgers · versioned schema migrations · multi-region and multi-AZ topologies
+
+**Platform Engineering**
+GitHub Actions · CI/CD with build-time vulnerability scanning · dev/QA/production environment parity · least-privilege IAM · secrets management · CloudWatch observability, dashboards and alarms · infrastructure cost engineering
+
+**Clients**
+TypeScript · React · React Native · Electron · iOS · Android · Android TV · Flutter
+
+**Languages**
+TypeScript · JavaScript · Node.js · Java · Python · C# / .NET
+
+**AI Engineering**
+AI SDLC frameworks and governance · evaluation harnesses · agent-assisted development workflows · Claude Code · Copilot · Codex · Cursor
 
 ---
 
-## Currently Exploring
+## How I Work
 
-- Kubernetes
-- Advanced Platform Engineering
-- Infrastructure Automation
-- High-Scale Video Infrastructure
+I care about the parts of a system that are hard to change later — service boundaries, data ownership, event contracts, failure behavior, and the blast radius of a bad deploy. Getting those right early is usually worth more than any amount of clever code written afterward.
+
+I also believe infrastructure should be reproducible from source. If an environment can't be rebuilt from code, it isn't understood yet.
+
+> Great software isn't defined by clever code — it's defined by systems that remain understandable, reliable, and adaptable as they grow.
 
 ---
 
-## GitHub Stats
+## Currently Going Deeper On
 
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JustinMJimenez&show_icons=true&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JustinMJimenez&layout=compact&hide_border=true)
+- High-scale real-time and live media infrastructure
+- Platform engineering and developer experience at multi-service scale
+- Applied AI in the software development lifecycle — governance, evaluation, and safe adoption
 
 ---
 
 ## Connect
 
-- GitHub: https://github.com/JustinMJimenez
-- LinkedIn: https://linkedin.com/in/justinmjimenez
-
----
-
-> *"The best architecture isn't the one that's hardest to build—it's the one that continues to scale long after the first release."*
+- **LinkedIn:** [linkedin.com/in/JustinMJimenez](https://linkedin.com/in/JustinMJimenez)
+- **Email:** Justin@JustinJimenez.me
+- 📍 Orlando, FL
